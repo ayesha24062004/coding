@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Frosty Flavors Ice Cream - Home</title>
+    <link rel="stylesheet" href="icecream_style.css">
+</head>
+<body>
+    <div class="bg-anim"></div>
+    <header>
+        <h1>Welcome to Frosty Flavors Ice Cream</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="icecream_home.html">Flavors</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section">
+            <h2>Delicious Ice Cream, Made Fresh Daily!</h2>
+            <p>Discover a world of flavors, from classic vanilla to exotic mango and more. Treat yourself to the creamiest, dreamiest ice cream in town!</p>
+            <a href="icecream_home.html" class="cta-btn">Explore Flavors</a>
+        </section>
+        <section class="order-section">
+            <h2>Order Your Ice Cream</h2>
+            <form class="order-form">
+                <label for="icecream-flavor">Select Flavor:</label>
+                <select id="icecream-flavor" name="icecream-flavor" required>
+                    <option value="">--Choose a flavor--</option>
+                    <option value="Vanilla">Vanilla</option>
+                    <option value="Chocolate">Chocolate</option>
+                    <option value="Strawberry">Strawberry</option>
+                    <option value="Mango">Mango</option>
+                    <option value="Mint">Mint</option>
+                    <option value="Cookies & Cream">Cookies & Cream</option>
+                    <option value="Pistachio">Pistachio</option>
+                    <option value="Blueberry">Blueberry</option>
+                    <option value="Lemon">Lemon</option>
+                </select>
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+                <label for="delivery-address">Delivery Address:</label>
+                <input type="text" id="delivery-address" name="delivery-address" placeholder="Enter your address" required>
+                <label for="location">Location:</label>
+                <input type="text" id="location" name="location" placeholder="City, State" required>
+                <button type="submit">Place Order</button>
+            </form>
+        </section>
+        <section class="flavor-info-section">
+            <h2 class="flavor-info-title">All Our Flavors</h2>
+            <div class="flavor-info-list">
+                <div class="flavor-info-card animate-in">
+                    <h3>Vanilla</h3>
+                    <p><strong>Price:</strong> $3.50</p>
+                    <p><strong>Recipe:</strong> Milk, vanilla beans, sugar, cream. Churned until smooth and creamy.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.1s;">
+                    <h3>Chocolate</h3>
+                    <p><strong>Price:</strong> $3.75</p>
+                    <p><strong>Recipe:</strong> Milk, cocoa powder, sugar, cream. Churned for a rich chocolate flavor.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.2s;">
+                    <h3>Strawberry</h3>
+                    <p><strong>Price:</strong> $3.75</p>
+                    <p><strong>Recipe:</strong> Strawberries, milk, sugar, cream. Churned for a fruity, creamy treat.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.3s;">
+                    <h3>Mango</h3>
+                    <p><strong>Price:</strong> $4.00</p>
+                    <p><strong>Recipe:</strong> Mangoes, milk, sugar, cream. Churned for a tropical, creamy treat.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.4s;">
+                    <h3>Mint</h3>
+                    <p><strong>Price:</strong> $3.75</p>
+                    <p><strong>Recipe:</strong> Mint leaves, milk, sugar, cream. Churned for a cool, creamy treat.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.5s;">
+                    <h3>Cookies & Cream</h3>
+                    <p><strong>Price:</strong> $4.00</p>
+                    <p><strong>Recipe:</strong> Vanilla ice cream, chocolate cookies, cream, sugar. Mixed for a crunchy delight.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.6s;">
+                    <h3>Pistachio</h3>
+                    <p><strong>Price:</strong> $4.25</p>
+                    <p><strong>Recipe:</strong> Pistachios, milk, sugar, cream. Churned for a nutty, creamy treat.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.7s;">
+                    <h3>Blueberry</h3>
+                    <p><strong>Price:</strong> $4.00</p>
+                    <p><strong>Recipe:</strong> Blueberries, milk, sugar, cream. Churned for a berrylicious treat.</p>
+                </div>
+                <div class="flavor-info-card animate-in" style="animation-delay:0.8s;">
+                    <h3>Lemon</h3>
+                    <p><strong>Price:</strong> $3.75</p>
+                    <p><strong>Recipe:</strong> Lemon juice, zest, milk, sugar, cream. Churned for a zesty, refreshing treat.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Frosty Flavors Ice Cream. All rights reserved.
+    </footer>
+</body>
+</html>
